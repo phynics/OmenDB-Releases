@@ -42,11 +42,10 @@ the same contract. Saved characters that used removed records lose those selecti
 
 ## Publishing
 
-The maintainer builds and publishes releases by hand, with the monorepo's `omen-dev omendb-release`
-commands (`check-bundle`, `tag`, `notes`, `update-channel`, `prune`); there is no Python here and no
-hosted CI. Builds run on macOS (SwiftData), from a clean archive only. Nothing is published unless
-every build succeeds. `prune` drops channel entries for contracts no longer listed, keeping the
-newest three; the maintainer then deletes those contracts' releases.
+The maintainer builds and publishes releases by hand; there is no Python here and no hosted CI.
+Builds run on macOS, from a clean archive only. Nothing is published unless every build succeeds.
+Retired contract entries are pruned from the channel, keeping the newest three, and their releases
+are removed.
 
 Apps read the channel from
 `https://raw.githubusercontent.com/phynics/OmenDB-Releases/main/channels/stable.json`.
