@@ -47,6 +47,10 @@
     {
       "digest": "6cc7bd7c30622127044209e57235b71d0c4812284159333262ca27c0ebd8d506",
       "omenBuilderRev": "710a6ab94edb969d389d98f9ebf3904a0c7c2a81"
+    },
+    {
+      "digest": "8be9584c8bdc1e91b98888d0ba611e945eaea0f2c48531e658d9b0d6728c6108",
+      "omenBuilderRev": "981bfcf8dbf1afdea62735d22662949761f50977"
     }
   ]
 }
