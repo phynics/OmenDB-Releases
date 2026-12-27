@@ -63,6 +63,10 @@
     {
       "digest": "391ee42e3518ab213d15ba084c307c9a0cbbb0578ce6e3002eb96afb63f6176c",
       "omenBuilderRev": "5a445e4235776d9eca9a281fbdd649e148564c2c"
+    },
+    {
+      "digest": "c2395edcd6ed1b2a95493eaaf1e61369b5d1f5d528fc8acb8d476feb0a5c159e",
+      "omenBuilderRev": "6b683b21f6dcf501a68c6a077b6548ba9ef22349"
     }
   ]
 }
