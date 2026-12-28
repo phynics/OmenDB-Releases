@@ -23,6 +23,16 @@
       "storeSHA256" : "2869a1c3fca857ef916fba03e1ed92c66f2bbfec9407263c12f567a17a67c20e"
     },
     {
+      "archiveGitSHA" : "ecf4e2e6727f55e21f2ae022165298c53c52e2e3",
+      "builtAt" : "2026-12-28T04:26:53Z",
+      "contentHash" : "4b0dc24cf0ed842673be6aea0189f5de7a1450be8f5eb6000aea0e89528ba0fa",
+      "epoch" : 3,
+      "manifestURL" : "https://github.com/phynics/OmenDB-Releases/releases/download/omendb/dda745cf/20261228-4b0dc24c/manifest.json",
+      "mechanicsContractDigest" : "273ed2c76d7c3776b1c1a67fd1aef7e5f2833a4db83f9bf4bc2eb532fcd3230d",
+      "resourceModelRevision" : 9,
+      "storeSHA256" : "6f9c31ef365dc23f90a6ea5d14f8a017345b7c9c28fa1424562c87ba2e6b157e"
+    },
+    {
       "archiveGitSHA" : "9bb1285d24c41bf8456a666acdc828ee88b7a905",
       "builtAt" : "2026-11-21T22:06:31Z",
       "contentHash" : "e61eb0098284f0f746391071aac73185187c833a337e0b83a3fe6967ffb2fd4f",
